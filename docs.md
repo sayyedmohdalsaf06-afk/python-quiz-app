@@ -4,7 +4,7 @@
 
 You will receive one practical and one written spot question, with no choice in either section. Draw your assigned diagram in StarUML or draw.io. Bring your lab journal.
 
-[Practical questions](#practical-questions) · [Spot questions](#spot-questions) · [Reusable prompt](#reusable-prompt)
+[Practical questions](#practical-questions) · [Spot questions](#spot-questions) · [Draw.io prompts](#drawio-prompts)
 
 Try drawing each model from its heading first. Then compare the actors, arrows and conditions with the worked example. The examples make reasonable assumptions where the question leaves a rule open. The Mermaid sketches are visual guides. Use the standard shapes described below for your final drawings.
 
@@ -604,29 +604,194 @@ A state chart shows how one object changes during its lifetime. Each change happ
 
 For example, a railway reservation moves from Held to Confirmed on `payment received [hold valid] / issue ticket`. If the hold expires first, the reservation moves to Expired.
 
-## Reusable prompt
+## Draw.io prompts
 
-Copy the text below and replace the last line with any one practical or spot question.
+Choose the diagram type for your practical and replace the placeholder with your question. Treat the suggested counts as guidelines. Check the notation and relationships before practising.
+
+### 1. Use Case Diagram — Q1 to Q4
 
 ```text
-Help me revise Software Engineering as a second-year CSE student.
-Use natural, clear English. Give a medium-length answer with short
-sentences, accurate terminology and one concrete example. Skip generic
-introductions and repeated conclusions.
+Draw a simple UML Use Case Diagram for the question given below.
 
-For a practical question, give a worked diagram and concise steps to
-recreate it in StarUML or draw.io. Identify the correct symbols,
-participants or entities, connections and arrow directions. Include
-conditions, multiplicities or alternative paths where relevant.
-State any assumption that affects the diagram. End with one drawing
-mistake I should check for.
+Use 2–3 main actors and approximately 6–10 essential use cases.
 
-For a spot question, aim for 100–150 words. Begin with a one-sentence
-definition, explain each main component and its symbol in simple
-language, then show how the components work together in one example.
+Represent actors using standard UML stick figures.
 
-Answer only the question below.
+Represent use cases using oval shapes.
 
-Question
-[Paste one question here]
+Draw one rectangular system boundary with the system name at the top.
+
+Place actors outside and use cases inside the system boundary.
+
+Connect actors to relevant use cases using solid association lines.
+
+Use include and extend relationships only where necessary.
+
+Use short and simple labels.
+
+Use strictly white fill, black borders, black text and black connectors.
+
+Keep the layout compact and easy to recreate manually.
+
+Avoid unnecessary actors, advanced features, colours and decorative styling. Generate only the editable diagram.
+
+Question:
+[PASTE QUESTION HERE]
+```
+
+### 2. Class Diagram — Q5 and Q6
+
+```text
+Draw a simple UML Class Diagram for the question given below.
+
+Include approximately 4–5 major classes.
+
+Use standard three-compartment UML class boxes containing class name, attributes and methods.
+
+Include 2–3 essential attributes and 2–3 relevant methods per class.
+
+Use simple data types such as int, String, double and boolean.
+
+Use private (-) and public (+) visibility symbols correctly.
+
+Connect classes using appropriate UML relationships.
+
+Include simple relationship labels and multiplicities wherever applicable.
+
+Keep class names and methods short and understandable.
+
+Use strictly white fill, black borders, black text and black connectors.
+
+Keep the diagram moderately detailed, compact and suitable for a second-year engineering practical. Avoid unnecessary classes, advanced programming concepts and decorative styling. Generate only the editable diagram.
+
+Question:
+[PASTE QUESTION HERE]
+```
+
+### 3. Sequence Diagram — Q7 to Q10
+
+```text
+Draw a simple UML Sequence Diagram for the question given below.
+
+Use only 3–4 essential participants.
+
+Arrange participants horizontally at the top.
+
+Draw vertical dashed lifelines below each participant.
+
+Include approximately 6–10 essential messages in chronological order.
+
+Use solid arrows for requests and dashed arrows for return messages.
+
+Use simple activation bars where appropriate.
+
+Use short message labels in plain English.
+
+Focus on the main workflow.
+
+Include one simple alternative condition only if necessary.
+
+Avoid unnecessary database queries, API calls and technical details.
+
+Use strictly white fill, black borders, black text and black arrows.
+
+Keep the diagram compact, readable and easy to recreate manually during a college practical. Generate only the editable diagram.
+
+Question:
+[PASTE QUESTION HERE]
+```
+
+### 4. Activity Diagram — Q11 to Q13
+
+```text
+Draw a simple UML Activity Diagram for the question given below.
+
+Use one filled black circle as the initial node.
+
+Use rounded rectangles for activities.
+
+Include approximately 6–10 essential activities.
+
+Use diamond shapes for necessary decisions.
+
+Label decision branches clearly using Yes/No or simple guard conditions.
+
+Connect activities using directional arrows.
+
+Use a proper UML final node consisting of a filled circle inside an outer circle.
+
+Arrange the main workflow vertically from top to bottom.
+
+Include only essential success and failure paths.
+
+Use strictly white fill, black borders, black text and black arrows.
+
+Avoid unnecessary swimlanes, parallel activities, complex conditions and decorative styling. Keep the diagram simple and suitable for a college practical. Generate only the editable diagram.
+
+Question:
+[PASTE QUESTION HERE]
+```
+
+### 5. Data Flow Diagram (DFD) — Q14
+
+```text
+Draw a simple Level 1 Data Flow Diagram for the question given below.
+
+Include approximately 2–3 relevant external entities.
+
+Include 4–5 essential processes.
+
+Include 1–3 relevant data stores.
+
+Represent external entities using rectangles.
+
+Represent processes using circles or rounded rectangles with process numbers.
+
+Represent data stores using standard DFD data store symbols.
+
+Represent data flow using directional arrows with meaningful labels.
+
+Connect external entities and data stores through appropriate processes.
+
+Do not use flowchart decision symbols or control-flow arrows.
+
+Use simple process names and short data flow labels.
+
+Use strictly white fill, black borders, black text and black arrows.
+
+Keep the diagram compact, technically correct and easy to understand. Avoid unnecessary processes and decorative styling. Generate only the editable diagram.
+
+Question:
+[PASTE QUESTION HERE]
+```
+
+### 6. State Chart Diagram — Q15
+
+```text
+Draw a simple UML State Chart Diagram for the question given below.
+
+Use a filled black circle as the initial state.
+
+Include approximately 6–8 essential states.
+
+Represent states using rounded rectangles.
+
+Use directional arrows to represent transitions between states.
+
+Label transitions with simple events or conditions.
+
+Include essential successful and unsuccessful transitions.
+
+Use a proper UML final state consisting of a filled circle inside an outer circle.
+
+Use short and meaningful state names.
+
+Arrange states in a simple logical order.
+
+Use strictly white fill, black borders, black text and black arrows.
+
+Avoid composite states, nested states, unnecessary conditions and advanced features. Keep the diagram compact and suitable for a second-year engineering practical. Generate only the editable diagram.
+
+Question:
+[PASTE QUESTION HERE]
 ```
